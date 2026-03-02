@@ -1,0 +1,142 @@
+{
+  "projectType": "saas",
+  "projectName": "SyftHub",
+  "projectDescription": "A registry and discovery platform for AI/ML endpoints with identity provider capabilities",
+  "theme": "palm",
+  "primaryColor": "#6366f1",
+  "lightColor": "#818cf8",
+  "darkColor": "#4f46e5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/endpoints",
+              "features/organizations",
+              "features/discovery",
+              "features/stars"
+            ]
+          },
+          {
+            "group": "Authentication",
+            "pages": [
+              "auth/overview",
+              "auth/hub-tokens",
+              "auth/satellite-tokens",
+              "auth/identity-provider"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/installation",
+              "deployment/docker",
+              "deployment/configuration",
+              "deployment/production"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Developer Tools",
+        "groups": [
+          {
+            "group": "SDKs",
+            "pages": [
+              "sdks/overview",
+              "sdks/python",
+              "sdks/typescript",
+              "sdks/golang"
+            ]
+          },
+          {
+            "group": "CLI",
+            "pages": [
+              "cli/installation",
+              "cli/commands",
+              "cli/configuration"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/endpoints",
+              "api/organizations",
+              "api/users",
+              "api/idp"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Advanced",
+        "groups": [
+          {
+            "group": "RAG Aggregator",
+            "pages": [
+              "aggregator/overview",
+              "aggregator/chat-api",
+              "aggregator/configuration"
+            ]
+          },
+          {
+            "group": "MCP Server",
+            "pages": [
+              "mcp/overview",
+              "mcp/authentication",
+              "mcp/tools"
+            ]
+          },
+          {
+            "group": "Federation",
+            "pages": [
+              "federation/overview",
+              "federation/jwks",
+              "federation/verification"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Endpoint registry for AI/ML models and data sources",
+    "Organization collaboration with role-based access control",
+    "Identity Provider (IdP) for federated authentication",
+    "Discovery and trending endpoints with star ratings",
+    "Multi-language SDKs (Python, TypeScript, Go)",
+    "CLI tool for command-line interactions",
+    "RAG orchestration service for chat workflows",
+    "MCP server for Model Context Protocol integration"
+  ],
+  "publicApiSurface": [
+    "POST /api/v1/auth/register",
+    "POST /api/v1/auth/login",
+    "POST /api/v1/auth/refresh",
+    "GET /api/v1/auth/me",
+    "POST /api/v1/endpoints",
+    "GET /api/v1/endpoints",
+    "GET /api/v1/endpoints/public",
+    "GET /api/v1/endpoints/trending",
+    "POST /api/v1/endpoints/{id}/star",
+    "POST /api/v1/organizations",
+    "GET /api/v1/organizations",
+    "POST /api/v1/organizations/{id}/members",
+    "GET /api/v1/token?aud={service}",
+    "GET /.well-known/jwks.json",
+    "POST /api/v1/verify",
+    "GET /{owner}/{slug}",
+    "SyftHubClient (Python SDK)",
+    "SyftHubClient (TypeScript SDK)",
+    "SyftHub CLI commands"
+  ]
+}
